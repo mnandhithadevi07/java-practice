@@ -1,30 +1,33 @@
-# java coder
-My Java programming practice and mini projects.
-# ☕ Java Practice
+# Challenge 01 - Basic Calculator
 
-Welcome to my Java practice repository!
+## Description
+A simple Java console application that performs basic arithmetic operations.
 
-This repository contains Java programs and mini projects that I build while learning Java.
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Remainder
+- Handles division by zero
 
-## 📂 Projects
+## Technologies Used
+- Java
+- IntelliJ IDEA
 
-### ✅ ATM Simulator
-A console-based ATM application.
+## Sample Output
 
-**Features**
-- PIN Validation
-- Check Balance
-- Deposit Money
-- Withdraw Money
-- Exit Option
+```
+Enter first number: 20
+Enter second number: 5
 
-## 📚 Concepts Covered
-- Variables
-- Scanner
-- If-Else
-- Switch Case
-- User Input
+Results
+Addition = 25
+Subtraction = 15
+Multiplication = 100
+Division = 4
+Remainder = 0
+```
 
----
-
-⭐ More Java challenges and mini projects coming soon!
+## Author
+Nandhitha Devi
